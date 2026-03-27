@@ -11,6 +11,6 @@ import router from '@adonisjs/core/services/router'
 
 router.get('/', async () => {
   return {
-    Hello: 'Welcome To PipeOps Adonis Js Example',
+    Hello: 'Welcome To PipeOps Adonis Js Examples',
   }
 })
